@@ -161,3 +161,9 @@ python -X utf8 -m PyInstaller --noconfirm --clean --onefile --noconsole `
 ```
 
 产物：`dist\KeyMouseMonitor.exe`
+
+---
+
+## 许可证
+
+本项目以 [MIT + No Capture License 1.1（MITNC-1.1）](../LICENSE) 许可发布。MITNC-1.1 是 source-available 许可，不是 OSI 认证的开源许可证。
